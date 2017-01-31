@@ -8,6 +8,9 @@ Welcome to the katas-catalog wiki!
 - [Penultimate Word](#): Find the penultimate (next-to-last) word from a string containing a sequence of words.
 - [Capitalize Words](#): Capitalize the first letter of each word from a string containing a sequence of words.
 
-### Intermediate
+### Intermediate Challenges
 - [Roman Numerals](Roman-Numerals)
 - [Bowling Scoring](Bowling-Scoring)
+- [Trigrams](#): Read trigrams (sequences of three words) from an 
+- [Poker Hand](#)
+
