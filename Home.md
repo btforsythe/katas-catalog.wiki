@@ -7,10 +7,13 @@ Welcome to the katas-catalog wiki!
 - [Hexadecimal Conversion](#): Convert a hexadecimal number (as a String) to its integer equivalent (and vice versa).
 - [Penultimate Word](#): Find the penultimate (next-to-last) word from a string containing a sequence of words.
 - [Capitalize Words](#): Capitalize the first letter of each word from a string containing a sequence of words.
+- [Babysitter]
+- [Red Pencil]
+- [Yahtzee]
 
 ### Intermediate Challenges
 - [Roman Numerals](Roman-Numerals)
 - [Bowling Scoring](Bowling-Scoring)
 - [Trigrams](#): Read trigrams (sequences of three words) from an 
-- [Poker Hand](#)
+- [Poker Scoring](#)
 
