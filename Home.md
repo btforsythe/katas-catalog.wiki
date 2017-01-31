@@ -12,8 +12,8 @@ Welcome to the katas-catalog wiki!
 - [Yahtzee]
 
 ### Intermediate Challenges
-- [Roman Numerals](Roman-Numerals)
-- [Bowling Scoring](Bowling-Scoring)
-- [Trigrams](#): Read trigrams (sequences of three words) from a public domain text (try [Project Gutenberg](https://www.gutenberg.org/)). Generate your own text from a randomly chosen trigram.
+- [Roman Numerals](Roman-Numerals): Convert Roman numerals to Arabic (and vice versa).
+- [Bowling Scoring](Bowling-Scoring): Score a boring game.
+- [Trigrams](#): Read trigrams (sequences of three words) from a public domain text (try [Project Gutenberg](https://www.gutenberg.org/)). Generate your own text starting with one of these trigrams chosen at random.
 - [Poker Scoring](#)
 
