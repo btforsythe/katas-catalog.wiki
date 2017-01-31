@@ -14,6 +14,6 @@ Welcome to the katas-catalog wiki!
 ### Intermediate Challenges
 - [Roman Numerals](Roman-Numerals)
 - [Bowling Scoring](Bowling-Scoring)
-- [Trigrams](#): Read trigrams (sequences of three words) from an 
+- [Trigrams](#): Read trigrams (sequences of three words) from a public domain text (try [Project Gutenberg](https://www.gutenberg.org/)). Generate your own text from a randomly chosen trigram.
 - [Poker Scoring](#)
 
